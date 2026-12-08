@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Student Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            animation: slideDown 1s ease;
+        }
+
+        /* Keyframe animation */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        /* Card styling */
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px gray;
+
+            /* Transition */
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        /* Transform and transition */
+        .card:hover {
+            transform: scale(1.08) rotate(2deg);
+            box-shadow: 0 8px 16px gray;
+        }
+
+        /* Image animation on hover */
+        img {
+            width: 150px;
+            height: 120px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.15);
+        }
+
+        /* Button styling */
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.4s, transform 0.4s;
+        }
+
+        button:hover {
+            background-color: orange;
+            transform: translateY(-5px);
+        }
+
+        /* Continuous keyframe animation */
+        h2 {
+            color: darkblue;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Student Website</h1>
+        <p>Learn, Explore and Grow</p>
+    </header>
+
+    <h2 align="center">Our Courses</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://placehold.co/150x120?text=C+Programming" alt="C Programming">
+            <h3>C Programming</h3>
+            <p>Learn basic programming concepts.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/150x120?text=Mathematics" alt="Mathematics">
+            <h3>Mathematics</h3>
+            <p>Improve your mathematical skills.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/150x120?text=Web+Development" alt="Web Development">
+            <h3>Web Development</h3>
+            <p>Learn HTML and CSS.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Student Website</p>
+    </footer>
+
+</body>
+</html>

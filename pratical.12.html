@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            color: black;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: purple;
+            font-size: 24px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Specificity Example */
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #student-name {
+            color: purple;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Arial;
+            color: brown;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="student-name">Rahul Sharma</h2>
+
+        <p><b>Course:</b> B.Tech CSE</p>
+
+        <p><b>Semester:</b> First Semester</p>
+
+        <p><b>College:</b> ABC University</p>
+
+        <p class="highlight">I am a Computer Science student.</p>
+
+        <p><b>Skills:</b> HTML, CSS, C Programming</p>
+
+        <h3>Contact Information</h3>
+
+        <p>Email:</p>
+        <input type="email" placeholder="Enter your email">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>

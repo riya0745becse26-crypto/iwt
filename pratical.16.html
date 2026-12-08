@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Pseudo-class */
+        a:hover {
+            color: red;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-elements */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::before {
+            content: "About: ";
+            font-weight: bold;
+            color: darkblue;
+        }
+
+        p::after {
+            content: " ✔";
+            color: green;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="box">
+        <h2>Welcome Student!</h2>
+
+        <p>This is my college webpage.</p>
+
+        <h3>My Subjects</h3>
+        <ul>
+            <li>Programming in C</li>
+            <li>Mathematics</li>
+            <li>Web Development</li>
+        </ul>
+
+        <h3>Visit College Website</h3>
+        <a href="https://www.chitkara.edu.in/">Click Here</a>
+
+        <h3>Contact Form</h3>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <button>Submit</button>
+    </div>
+
+</body>
+</html>
